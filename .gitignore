@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+data/reviews.csv
+data/*.db
+*.cache
+.env
+.DS_Store
